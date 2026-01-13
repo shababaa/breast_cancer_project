@@ -1,6 +1,7 @@
 # Breast Cancer Tumor Classification with Scikit-Learn
 
-This project uses the Breast Cancer Wisconsin (Diagnostic) dataset to predict whether a tumor is **benign (0)** or **malignant (1)** based on various measurements of cell nuclei from a breast mass. The goal is to build and interpret machine learning models that can assist in early cancer detection.
+This project uses the Breast Cancer Wisconsin (Diagnostic) dataset to predict whether a tumor is **benign (0)** or **malignant (1)** based on various measurements of cell nuclei from a breast mass. Built an end-to-end ML classification project using Python, Pandas, scikit-learn, and Matplotlib to predict breast tumors as benign or malignant.
+
 
 ---
 
